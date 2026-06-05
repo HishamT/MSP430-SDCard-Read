@@ -1,0 +1,25 @@
+# GCC build outputs
+build/
+*.elf
+*.hex
+*.map
+*.lst
+*.o
+*.d
+
+# Legacy build directories, if created locally
+Debug/
+Release/
+
+# Editor/OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
